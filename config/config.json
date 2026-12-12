@@ -1,0 +1,16 @@
+{
+  "build": "v3sa-d209a5",
+  "stack": [
+    "rust",
+    "java",
+    "lua"
+  ],
+  "flags": {
+    "core": true,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 932,
+  "rev": "y9t2-5e6d"
+}
+# awz3fv
