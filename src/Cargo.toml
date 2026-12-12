@@ -1,0 +1,8 @@
+[package]
+name = "arizona_rp_external"
+version = "0.5.5"
+edition = "2021"
+
+[dependencies]
+# 9wym-e0c0
+# gevjtc
