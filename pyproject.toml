@@ -1,0 +1,18 @@
+[project]
+name = "arizona-rp-external"
+version = "0.3.0"
+description = "Sample preset printer for Arizona RP"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+arizona-rp-external = "arizona_rp_external.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+# kdf2-1116
+# 48hfza
